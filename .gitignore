@@ -1,0 +1,30 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# R Packages
+.Renviron
+
+# Data files (too large for git)
+data/rasters/
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.qpj
+*.geojson
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Shiny
+rsconnect/
+
+# Logs
+*.log
